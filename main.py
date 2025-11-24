@@ -2,7 +2,7 @@ import asyncio
 from aiogram import types, Bot, Dispatcher
 from aiogram.filters import Command
 
-TOKEN = '8271300652:AAGT5SN_zm3Ni_GW_THGlGRAJLRxW5XSvcA'
+TOKEN = 'YOUR_TOKEN'
 chanel = '@foronlyzayavkalar'
 user_data = {}
 
